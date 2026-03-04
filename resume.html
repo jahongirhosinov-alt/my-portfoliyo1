@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jahongir | Resume</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">Jahongir.dev</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-key="nav-home">Asosiy</a></li>
+                    <li><a href="about.html" data-key="nav-about">Men haqimda</a></li>
+                    <li><a href="projects.html" data-key="nav-projects">Loyihalar</a></li>
+                    <li><a href="resume.html" class="active" data-key="nav-resume">Rezyume</a></li>
+                    <li><a href="contact.html" data-key="nav-contact">Aloqa</a></li>
+                </ul>
+                <div class="controls">
+                    <select id="lang-picker">
+                        <option value="uz">UZ</option>
+                        <option value="ru">RU</option>
+                        <option value="en">EN</option>
+                    </select>
+                    <div class="theme-switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <label for="theme-toggle" class="slider"></label>
+                    </div>
+                    <div class="hamburger" id="mobile-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="resume-page">
+            <div class="container">
+                <div class="resume-wrapper">
+                    <div class="resume-header">
+                        <h1 data-key="resume-title">Resume</h1>
+                        <a href="assets/resume.pdf" download class="btn btn-primary"
+                            data-key="btn-download-resume">Download PDF</a>
+                    </div>
+
+                    <div class="resume-grid">
+                        <aside class="resume-sidebar">
+                            <div class="resume-section">
+                                <h2>Skills</h2>
+                                <div class="side-skills">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">TypeScript</span>
+                                    <span class="tech-tag">Next.js</span>
+                                    <span class="tech-tag">Tailwind</span>
+                                    <span class="tech-tag">Node.js</span>
+                                </div>
+                            </div>
+                            <div class="resume-section">
+                                <h2>Education</h2>
+                                <p><strong>Bachelor of Computer Science</strong><br>University of Technology<br>2016 -
+                                    2020</p>
+                            </div>
+                        </aside>
+
+                        <div class="resume-main">
+                            <div class="resume-section">
+                                <h2>Work Experience</h2>
+                                <div class="timeline">
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h3>Senior Frontend Developer</h3>
+                                            <p class="company">Tech Solutions | 2022 - Present</p>
+                                            <ul>
+                                                <li>Led development of multiple high-traffic web applications using
+                                                    modern frameworks.</li>
+                                                <li>Mentored junior developers and established best practices for code
+                                                    quality.</li>
+                                                <li>Optimized performance across all platforms, achieving 90+ Lighthouse
+                                                    scores.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-content">
+                                            <h3>Frontend Developer</h3>
+                                            <p class="company">Innovate Web | 2020 - 2022</p>
+                                            <ul>
+                                                <li>Built responsive and pixel-perfect UIs from designer mockups.</li>
+                                                <li>Integrated RESTful APIs and managed complex application state.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-key="footer-text">© 2026 Jahongir. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

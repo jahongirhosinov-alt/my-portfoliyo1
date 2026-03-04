@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jahongir | Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">Jahongir.dev</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-key="nav-home">Asosiy</a></li>
+                    <li><a href="about.html" data-key="nav-about">Men haqimda</a></li>
+                    <li><a href="projects.html" class="active" data-key="nav-projects">Loyihalar</a></li>
+                    <li><a href="resume.html" data-key="nav-resume">Rezyume</a></li>
+                    <li><a href="contact.html" data-key="nav-contact">Aloqa</a></li>
+                </ul>
+                <div class="controls">
+                    <select id="lang-picker">
+                        <option value="uz">UZ</option>
+                        <option value="ru">RU</option>
+                        <option value="en">EN</option>
+                    </select>
+                    <div class="theme-switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <label for="theme-toggle" class="slider"></label>
+                    </div>
+                    <div class="hamburger" id="mobile-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="projects-page">
+            <div class="container">
+                <div class="section-title">
+                    <h1 data-key="projects-title">Featured Projects</h1>
+                    <div class="underline"></div>
+                </div>
+                <div class="projects-grid" id="projects-container">
+                    <div class="project-card">
+                        <div class="project-img">Ecommerce</div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>A high-performance online store with complex filtering, state management, and responsive
+                                design for all devices.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">JavaScript</span> <span class="tech-tag">Tailwind</span> <span
+                                    class="tech-tag">API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm">Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img">Dashboard</div>
+                        <div class="project-info">
+                            <h3>Admin Analytics</h3>
+                            <p>Interactive dashboard visualizing complex data sets with dynamic charts and real-time
+                                updates.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">React</span> <span class="tech-tag">D3.js</span> <span
+                                    class="tech-tag">Auth</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm">Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img">Fitness</div>
+                        <div class="project-info">
+                            <h3>Fitness Tracker</h3>
+                            <p>Progressive web app for tracking workouts and nutrition with offline capabilities.</p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">JS</span> <span class="tech-tag">PWA</span> <span
+                                    class="tech-tag">Firebase</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm">Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More projects follow similar structure -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-key="footer-text">© 2026 Jahongir. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

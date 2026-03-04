@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jahongir | Frontend Developer & Mentor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">Jahongir.dev</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" data-key="nav-home">Asosiy</a></li>
+                    <li><a href="about.html" data-key="nav-about">Men haqimda</a></li>
+                    <li><a href="projects.html" data-key="nav-projects">Loyihalar</a></li>
+                    <li><a href="resume.html" data-key="nav-resume">Rezyume</a></li>
+                    <li><a href="contact.html" data-key="nav-contact">Aloqa</a></li>
+                </ul>
+                <div class="controls">
+                    <select id="lang-picker">
+                        <option value="uz">UZ</option>
+                        <option value="ru">RU</option>
+                        <option value="en">EN</option>
+                    </select>
+                    <div class="theme-switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <label for="theme-toggle" class="slider"></label>
+                    </div>
+                    <div class="hamburger" id="mobile-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">Available for Mentorship</div>
+                    <h1>Jahongir</h1>
+                    <h2 data-key="hero-title">Frontend Developer & Mentor</h2>
+                    <p data-key="hero-desc">Building responsive, scalable, and user-focused web applications with over 3
+                        years of commercial experience. Passionate about clean code and helping the next generation of
+                        developers thrive.</p>
+                    <div class="hero-btns">
+                        <a href="projects.html" class="btn btn-primary" data-key="btn-view-projects">View projects</a>
+                        <a href="contact.html" class="btn btn-outline" data-key="btn-contact">Contact me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills">
+            <div class="container">
+                <div class="section-title">
+                    <h2 data-key="skills-title">Core Skills</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">HTML</div>
+                        <h3>HTML5</h3>
+                        <p>Semantic structure & SEO</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">CSS</div>
+                        <h3>CSS3</h3>
+                        <p>Modern layouts & Animations</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>ES6+, Async, DOM</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">UI</div>
+                        <h3>UI/UX</h3>
+                        <p>Design principles & visual hierarchy</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">API</div>
+                        <h3>REST API</h3>
+                        <p>Integration & Data fetching</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">GIT</div>
+                        <h3>Git</h3>
+                        <p>Version control & Collaboration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-key="footer-text">© 2026 Jahongir. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
